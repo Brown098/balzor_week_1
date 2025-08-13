@@ -1,0 +1,29 @@
+@page "/fruits"
+<h3>水果列表</h3>
+<input @bind="newFruit" placeholder="输入水果名"/>
+<button @onclick = "AddFruit">添加</button>
+@if(fruits.Count==0){
+    <p>暂无水果</p>
+}
+else{
+    <ul>
+        @foreach (var item in fruits)
+        {
+            <li>
+                @item
+                <button class="btn btn-sm btn-danger" @onclick ="()=>RemoveFruit(item)">删除</button>
+            </li>
+        }
+    </ul>
+}
+@code{
+    List<string> fruits=new();
+        string newFruit="";
+        void AddFruit(){
+            if(!string.IsNullOrWhiteSpace(newFruit)){
+                fruits.Add(newFruit);
+                newFruit ="";
+            }
+        }
+        void RemoveFruit(string item)=>fruits.Remove(item);
+}

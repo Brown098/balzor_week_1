@@ -1,0 +1,15 @@
+@page "/counter_advanced"
+<h3> 计数器升级版</h3>
+<p>当前计数 @count</p>
+<p>步长:<input type="number" @bind = "step"/></p>
+<button class="btn btn-success " @onclick = "increase">加步长</button>
+<button class="btn btn-warning " @onclick ="dec">减步长</button>
+<button class="btn btn-danger" @onclick = "reset">重置</button>
+@code{
+    int  count =0;
+    int step=0;
+    void increase() =>count+=step;
+    void dec()=>count-=step;
+    void reset()=>count =0;
+
+}

@@ -1,0 +1,8 @@
+
+@page "/shujubangding"
+<h3>双向数据绑定</h3>
+<input @bind="username" placeholder="请输入你的名字"/>
+<p>你好,@username</p>
+@code {
+    string username = "";
+}

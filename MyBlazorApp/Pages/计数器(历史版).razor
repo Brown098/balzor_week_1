@@ -1,0 +1,36 @@
+@page "/count_history"
+<h3>计算器历史版</h3>
+<p>当前计数:@count</p>
+<p>步长:<input type="number" @bind="step"/></p>
+<button class="btn btn-success" @onclick="Increase">加计数</button>
+<button class="btn btn-warning" @onclick = "Dec">减计数</button>
+<button class="btn btn-danger" @onclick="reset">重置</button>
+<h4>操作历史</h4>
+@if(history.Count==0){
+    <p>无记录</p>
+}
+else{
+    <ul>
+        @foreach (var record in history)
+        {
+            <li>@record</li>
+        }
+    </ul>
+}
+@code{
+    int count=0;
+    int step=1;
+    List<string> history=new();
+        void Increase(){
+            count+=step;
+            history.Add($"加{step}=>{count}");
+        }
+        void Dec(){
+            count-=step;
+            history.Add($"减{step}=>{count}");
+        }
+        void reset(){
+            count=0;
+            history.Add($"重置为0");
+        }
+}

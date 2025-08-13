@@ -1,0 +1,10 @@
+@page "/event"
+<h3>事件绑定示例</h3>
+<p>当前计数,@count</p>
+<button class="btn btn-primary" @onclick="Increcurrent">加一</button>
+<button class="btn btn-danger"  @onclick="Dec">减一</button>
+@code {
+int count =0;
+void Increcurrent()=>count++;
+void Dec()=>count--;
+}
