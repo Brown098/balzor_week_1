@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "MyBlazorApp",
   "resources": {
-    "hash": "sha256-gbHkxjjlYdHUVfHjYg72krTxHBysh2i7GXluKcnp3NI=",
+    "hash": "sha256-ouen++G/OfP5j6e9l5got2sjmjV2Yj3VqsFWCL1bJsg=",
     "jsModuleNative": {
       "dotnet.native.8.0.19.5t80p4acb2.js": "sha256-O/NCYcAN9uPocD7ns7AzF/cqx7f5vL1PTJCQs0vEXyk="
     },
@@ -31,7 +31,7 @@
       "Microsoft.Extensions.Primitives.wasm": "sha256-6187ynEahDlSLMBvD4vAmiLpZ3clRb5xu6rM7O8AxNo=",
       "Microsoft.JSInterop.wasm": "sha256-DJUAkuEcQy58dHIzMO7Yx7QurjKj1Srp/q8SwT8DQ/8=",
       "Microsoft.JSInterop.WebAssembly.wasm": "sha256-ePdM5cjDZG1jsIGmUlzOBGH2O6dZI7MzER1/yJqgA64=",
-      "MyBlazorApp.wasm": "sha256-IK455sI9iUvFrjcGOWTpM58NGfmoYUnrNHSTB4MRab4=",
+      "MyBlazorApp.wasm": "sha256-vr54oJy7Aj0AT0G4xP+6wy9ngCtk3O4gWgrXtcgqXo0=",
       "System.Collections.Concurrent.wasm": "sha256-8SdbNm0dHynN6lguowczzUoz94V6znTRltGwd+IX0rk=",
       "System.Collections.wasm": "sha256-ddpJV8b6hPjdqcTmEqOt5ay3Tkyy7xOK/T0j8J8SHN4=",
       "System.ComponentModel.wasm": "sha256-4gSYPm96L8CT5pKE25MQFQR0tJyEQi2zi4BO8+YEzwk=",
@@ -45,7 +45,7 @@
       "System.Private.CoreLib.wasm": "sha256-Blt9gZ8TDi20WiAsaAEpcKhdl1bE07iRdpTQOA84KtE=",
       "System.Private.Uri.wasm": "sha256-wp4qgxDHpN6HLr37QmZeiJRvasBdW71vmdIJIJyO6rk=",
       "System.Runtime.InteropServices.JavaScript.wasm": "sha256-Rh0cUpa9Dix5k56M6NTaN3OuPDR8opVBMo8Ggr1hYIg=",
-      "System.Runtime.wasm": "sha256-XoP16NL40nAPbKdPIOr6wuYkZ5R+U75BriwXF66Sg4M=",
+      "System.Runtime.wasm": "sha256-o6/R3aMIEumRrW3Uo37BxoKQN82sGgX9zFllyRz8owE=",
       "System.Text.Encodings.Web.wasm": "sha256-0Z02HiML03pKH91yj+/s10r4GoV8zDY8hz2FMfCs5B8=",
       "System.Text.Json.wasm": "sha256-/HoV4esBnN8zAo27gp4rDjTfwgiZ97Re4Sj8y89i144=",
       "System.Text.RegularExpressions.wasm": "sha256-NhfemhQnFW2VjY2KTBxroN34AjRoR6MoboUDHuzO+tU="
